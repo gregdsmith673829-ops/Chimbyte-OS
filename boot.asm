@@ -73,7 +73,7 @@ main:
      call puts
 
 
-     hltz 
+     hlt
 
      
 .halt:
